@@ -102,3 +102,45 @@ h1 + h3, h3 + h3 {
     color: #1A1A1A;
     padding: 10px 30px;
 }
+
+/* THIRD SECTION */
+.third {
+    background-color: #00B172;
+    margin: 30px;
+    color: white;
+    display: flex;
+    justify-content: space-between; 
+    padding: 40px;
+}
+.logo-app-container{
+    width: 250px;
+    padding-top: 30px;
+}
+.logo-app-container img{
+    max-width: 100%;
+}
+.third h2 {
+    padding: 12px;
+    border-bottom: 3px solid white;
+    width: fit-content;
+    font-size: 1.6rem;
+}
+.third-flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 75%;
+}
+.third h3{
+    font-size: 1.4rem;
+    margin: 25px 0;
+}
+.third p {
+    font-size: 1.15rem;
+}
+.icon-white-container {
+    width: 100px;
+}
+.icon-white-container img{
+    max-width: 100%;
+}
